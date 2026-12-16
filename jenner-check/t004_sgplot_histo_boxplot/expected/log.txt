@@ -1,0 +1,61 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          libname TPsexp ".";
+NOTE: Libref TPSEXP was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_2d66d3db3a9e4df094f20c6c4bf24da9
+4          data TPsexp.kenya;
+5            infile datalines;
+6            length county $ 16;
+7            input county $ electricity radio television refrigerator landlinephone mobilephone solarpanel table chair sofa bed cupboard clock microwave dvdplayer cdplayer;
+8          datalines;
+56         ;
+57         run;
+
+NOTE: The data set TPSEXP.KENYA has 47 observations and 17 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59         PROC SGPLOT DATA=TPsexp.kenya;
+60         HISTOGRAM electricity;
+61         RUN;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.09 seconds
+      
+
+62         PROC SGPLOT DATA=TPsexp.kenya;
+63         HISTOGRAM television;
+64         RUN;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+65         PROC SGPLOT DATA=TPsexp.kenya;
+66         HISTOGRAM mobilephone;
+67         RUN;
+NOTE: Listing image output written to ./ods_output/sgplot2.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+
+68
+69         proc sgplot data= TPsexp.kenya ;
+70         vbox electricity / boxwidth = 0.25 discreteoffset= -0.5;
+71         vbox television / boxwidth = 0.25 discreteoffset= 0;
+72         vbox refrigerator / boxwidth = 0.25 discreteoffset= 0.5;
+73         run;
+NOTE: Listing image output written to ./ods_output/sgplot3.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+

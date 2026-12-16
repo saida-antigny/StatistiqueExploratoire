@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-16T09:29:59.279176Z",
+  "_captured_run_id": "r_af48425cc0f34ecb86b78e2519260462",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set TPSEXP.KENYA has 47 observations and 17 variables.",
+    "NOTE: The data set WORK.MATRICE_COVARIANCE has 19 observations and 18 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

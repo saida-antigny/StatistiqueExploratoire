@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-16T09:30:00.908928Z",
+  "_captured_run_id": "r_b68f7b7e269a4def8cc90fd82b0d2292",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set TPSEXP.KENYA has 47 observations and 17 variables.",
+    "NOTE: The data set WORK.TREE has 93 observations and 27 variables.",
+    "NOTE: The data set WORK.TREE has 93 observations and 27 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

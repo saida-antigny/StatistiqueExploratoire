@@ -1,0 +1,162 @@
+                           Classification ascendante hierarchique des districts, methode=WARD                          1
+                                                                                09:30 Wednesday, December 16, 2026
+
+                                                 The CLUSTER Procedure
+                                        Ward's Minimum Variance Cluster Analysis
+
+                                          Eigenvalues of the Covariance Matrix
+
+                                      Eigenvalue      Difference    Proportion    Cumulative
+
+                               1   2116.02548948   2030.22971364        0.8663        0.8663
+                               2     85.79577584     16.63650408        0.0351        0.9014
+                               3     69.15927176     13.95068733        0.0283        0.9297
+                               4     55.20858443     26.22601652        0.0226        0.9523
+                               5     28.98256791      1.50301965        0.0119        0.9642
+                               6     27.47954826      4.09634767        0.0112        0.9754
+                               7     23.38320059      7.58906778        0.0096        0.9850
+                               8     15.79413281      8.57627408        0.0065        0.9915
+                               9      7.21785872      2.75043605        0.0030        0.9944
+                              10      4.46742267      1.45512362        0.0018        0.9962
+                              11      3.01229905      0.58096251        0.0012        0.9975
+                              12      2.43133654      0.92537828        0.0010        0.9985
+                              13      1.50595827      0.34844380        0.0006        0.9991
+                              14      1.15751447      0.27300433        0.0005        0.9996
+                              15      0.88451014      0.68429189        0.0004        0.9999
+                              16      0.20021824                        0.0001        1.0000
+
+                                The data have been standardized to mean 0 and variance 1
+                                 Root-Mean-Square Total-Sample Standard Deviation    1
+                                                            
+                                                    Cluster History
+
+   NCL    --------Clusters Joined---------    FREQ    SPRSQ      RSQ       PSF        PST2  Tie
+
+    46    SiayaC            TanaRiver        2    0.0002    0.9998    138.9752           .     
+    45    Mombasa           CL46             3    0.0003    0.9996    105.6056      1.6911     
+    44    Isiolo            TaitaTaveta      2    0.0003    0.9993     97.2881           .     
+    43    Bomet             Nyeri            2    0.0003    0.9990     92.5001           .     
+    42    Kwale             CL45             4    0.0005    0.9985     81.9380      2.1271     
+    41    CL44              CL42             6    0.0006    0.9979     72.9652      1.9262     
+    40    Elgeyo            Machakos         2    0.0006    0.9974     67.6617           .     
+    39    CL40              Kiambu           3    0.0007    0.9967     63.2899      1.1271     
+    38    Embu              Nakuru           2    0.0010    0.9957     56.6241           .     
+    37    Lamu              Marsabit         2    0.0010    0.9947     51.9294           .     
+    36    Kilifi            Nandi            2    0.0012    0.9935     48.0656           .     
+    35    CL43              CL41             8    0.0012    0.9923     45.4134      3.5551     
+    34    Kajiado           Wajir            2    0.0015    0.9908     42.4243           .     
+    33    Laikipia          Nairobi          2    0.0015    0.9893     40.4657           .     
+    32    Muranga           Samburu          2    0.0015    0.9878     39.0455           .     
+    31    Mandera           TharakaNithi     2    0.0017    0.9861     37.7810           .     
+    30    CL37              Narok            3    0.0019    0.9842     36.4110      1.8448     
+    29    CL38              CL36             4    0.0022    0.9820     35.0065      2.0473     
+    28    Kirinyaga         CL30             4    0.0024    0.9796     33.7078      1.6286     
+    27    CL29              CL34             6    0.0024    0.9771     32.8596      1.6680     
+    26    UasinGishu        Vihiga           2    0.0025    0.9747     32.3113           .     
+    25    Makueni           WestPokot        2    0.0030    0.9717     31.4753           .     
+    24    Kisii             CL32             3    0.0031    0.9686     30.8312      2.0173     
+    23    Garissa           CL25             3    0.0032    0.9654     30.4515      1.0706     
+    22    CL27              CL33             8    0.0032    0.9622     30.2875      1.9933     
+    21    CL28              CL26             6    0.0034    0.9588     30.2558      1.7213     
+    20    Baringo           Kisumu           2    0.0039    0.9549     30.0913           .     
+    19    HomaBay           Kericho          2    0.0043    0.9506     29.9482           .     
+    18    Bungoma           Meru             2    0.0046    0.9460     29.9010           .     
+    17    CL23              Migori           4    0.0048    0.9413     30.0467      1.5547     
+    16    CL31              TransNzoia       3    0.0049    0.9364     30.4109      2.9159     
+    15    Busia             Kitui            2    0.0053    0.9310     30.8584           .     
+    14    Kakamega          Nyandarua        2    0.0056    0.9255     31.5265           .     
+    13    CL20              CL24             5    0.0058    0.9197     32.4426      2.0331     
+    12    Nyamira           Turkana          2    0.0063    0.9134     33.5685           .     
+    11    CL39              CL22            11    0.0066    0.9068     35.0353      4.1735     
+    10    CL18              CL14             4    0.0079    0.8989     36.5681      1.5532     
+     9    CL19              CL12             4    0.0087    0.8902     38.5223      1.6521     
+     8    CL15              CL9              6    0.0115    0.8787     40.3551      1.8783     
+     7    CL13              CL16             8    0.0124    0.8663     43.1986      3.5485     
+     6    CL8               CL17            10    0.0174    0.8489     46.0677      2.9622     
+     5    CL11              CL21            17    0.0200    0.8289     50.8799      9.3407     
+     4    CL10              CL6             14    0.0254    0.8035     58.6171      3.6985     
+     3    CL35              CL5             25    0.0681    0.7354     61.1353     28.3496     
+     2    CL7               CL4             22    0.0753    0.6601     87.3887     10.6634     
+     1    CL2               CL3             47    0.6601    0.0000           .     87.3887     
+
+
+                           Classification ascendante hierarchique des districts, methode=WARD                          2
+                                                                                09:30 Wednesday, December 16, 2026
+
+
+                                              Cluster Dendrogram
+
+         B K K M S M T T B M K N B K H K N T G M W M B N I T K M S T E M K E N K N K W L N K L M N U V
+         a i i u a a h r u e a y u i o e y u a a e i o y s a w o i a l a i m a i a a a a a i a a a a i
+         r s s r m n a a n r k a s t m r a r r k s g m e i i a m a n g c a b k l n j j i i r m r r s h
+         i u i a b d r n g u a n i u a i m k i u t o e r o t l b y a e h m u u i d i i k r i u s o i i
+         n m i n u e a s o   m d a i B c i a s e P r t i l a e a a R y a b   r f i a r i o n   a k n g
+         g u   g r r k N m   e a     a h r n s n o i     o T   s C i o k u   u i   d   p b y   b   G a
+         o     a u a a z a   g r     y o a a a i k         a   a   v   o           o   i i a   i   i
+                     N o     a u                 o         v       e   s               a   g   t   s
+                     i i       a                 t         e       r                       a       h
+                     t a                                   t                                       u
+                     h                                     a
+                     i
+
+0.6601 + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+     0 + XXXXXXXXX XXXXX XXXXXXX XXX XXXXXXX XXXXXXX XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXX
+
+Merge Distance
+
+                                                     Valeurs tests              09:30 Wednesday, December 16, 2026     3
+
+                               ---------------------------------------------------------
+                               |                            |       valeur test        |
+                               |                            |--------------------------|
+                               |                            |         Classes          |
+                               |                            |--------------------------|
+                               |                            |   1    |   2    |   3    |
+                               |----------------------------+--------+--------+--------|
+                               |electricity                 |   -5.85|    1.32|    5.30|
+                               |radio                       |   -5.75|    1.40|    5.13|
+                               |television                  |   -5.28|    0.44|    5.41|
+                               |refrigerator                |   -5.71|    1.09|    5.33|
+                               |landlinephone               |   -5.43|    0.27|    5.70|
+                               |mobilephone                 |   -5.22|    1.15|    4.75|
+                               |solarpanel                  |   -5.14|    0.65|    5.08|
+                               |table                       |   -5.64|    1.63|    4.82|
+                               |chair                       |   -5.37|    1.27|    4.82|
+                               |sofa                        |   -5.55|    1.31|    4.98|
+                               |bed                         |   -5.38|    0.71|    5.29|
+                               |cupboard                    |   -5.13|    1.42|    4.43|
+                               |clock                       |   -5.34|    1.10|    4.92|
+                               |microwave                   |   -5.57|    2.19|    4.28|
+                               |dvdplayer                   |   -5.30|    0.45|    5.41|
+                               |cdplayer                    |   -5.48|    0.91|    5.23|
+                               ---------------------------------------------------------
+

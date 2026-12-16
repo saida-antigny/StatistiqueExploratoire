@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_univariate_corr",
+  "source_file": "code.sas",
+  "source_blob_sha": "35954070b8fa648afa8b057cbf2452894f6de021",
+  "source_commit": "06c8ebe7b345fbaac8be02e91ffbee83ed28eb62",
+  "notes": "PROC CONTENTS, MEANS, UNIVARIATE and CORR on the kenya table; statements as written in code.sas, with a 47-row mock kenya table (county + 16 asset variables) replacing the unavailable kenya.txt and the local libname path"
+}

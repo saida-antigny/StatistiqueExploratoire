@@ -1,0 +1,331 @@
+                           Classification ascendante hierarchique des districts, methode=WARD                          1
+                                                                                09:30 Wednesday, December 16, 2026
+
+                                                 The CLUSTER Procedure
+                                        Ward's Minimum Variance Cluster Analysis
+
+                                          Eigenvalues of the Covariance Matrix
+
+                                      Eigenvalue      Difference    Proportion    Cumulative
+
+                               1   2116.02548948   2030.22971364        0.8663        0.8663
+                               2     85.79577584     16.63650408        0.0351        0.9014
+                               3     69.15927176     13.95068733        0.0283        0.9297
+                               4     55.20858443     26.22601652        0.0226        0.9523
+                               5     28.98256791      1.50301965        0.0119        0.9642
+                               6     27.47954826      4.09634767        0.0112        0.9754
+                               7     23.38320059      7.58906778        0.0096        0.9850
+                               8     15.79413281      8.57627408        0.0065        0.9915
+                               9      7.21785872      2.75043605        0.0030        0.9944
+                              10      4.46742267      1.45512362        0.0018        0.9962
+                              11      3.01229905      0.58096251        0.0012        0.9975
+                              12      2.43133654      0.92537828        0.0010        0.9985
+                              13      1.50595827      0.34844380        0.0006        0.9991
+                              14      1.15751447      0.27300433        0.0005        0.9996
+                              15      0.88451014      0.68429189        0.0004        0.9999
+                              16      0.20021824                        0.0001        1.0000
+
+                                The data have been standardized to mean 0 and variance 1
+                                 Root-Mean-Square Total-Sample Standard Deviation    1
+                                                            
+                                                    Cluster History
+
+   NCL    --------Clusters Joined---------    FREQ    SPRSQ      RSQ       PSF        PST2  Tie
+
+    46    SiayaC            TanaRiver        2    0.0002    0.9998    138.9752           .     
+    45    Mombasa           CL46             3    0.0003    0.9996    105.6056      1.6911     
+    44    Isiolo            TaitaTaveta      2    0.0003    0.9993     97.2881           .     
+    43    Bomet             Nyeri            2    0.0003    0.9990     92.5001           .     
+    42    Kwale             CL45             4    0.0005    0.9985     81.9380      2.1271     
+    41    CL44              CL42             6    0.0006    0.9979     72.9652      1.9262     
+    40    Elgeyo            Machakos         2    0.0006    0.9974     67.6617           .     
+    39    CL40              Kiambu           3    0.0007    0.9967     63.2899      1.1271     
+    38    Embu              Nakuru           2    0.0010    0.9957     56.6241           .     
+    37    Lamu              Marsabit         2    0.0010    0.9947     51.9294           .     
+    36    Kilifi            Nandi            2    0.0012    0.9935     48.0656           .     
+    35    CL43              CL41             8    0.0012    0.9923     45.4134      3.5551     
+    34    Kajiado           Wajir            2    0.0015    0.9908     42.4243           .     
+    33    Laikipia          Nairobi          2    0.0015    0.9893     40.4657           .     
+    32    Muranga           Samburu          2    0.0015    0.9878     39.0455           .     
+    31    Mandera           TharakaNithi     2    0.0017    0.9861     37.7810           .     
+    30    CL37              Narok            3    0.0019    0.9842     36.4110      1.8448     
+    29    CL38              CL36             4    0.0022    0.9820     35.0065      2.0473     
+    28    Kirinyaga         CL30             4    0.0024    0.9796     33.7078      1.6286     
+    27    CL29              CL34             6    0.0024    0.9771     32.8596      1.6680     
+    26    UasinGishu        Vihiga           2    0.0025    0.9747     32.3113           .     
+    25    Makueni           WestPokot        2    0.0030    0.9717     31.4753           .     
+    24    Kisii             CL32             3    0.0031    0.9686     30.8312      2.0173     
+    23    Garissa           CL25             3    0.0032    0.9654     30.4515      1.0706     
+    22    CL27              CL33             8    0.0032    0.9622     30.2875      1.9933     
+    21    CL28              CL26             6    0.0034    0.9588     30.2558      1.7213     
+    20    Baringo           Kisumu           2    0.0039    0.9549     30.0913           .     
+    19    HomaBay           Kericho          2    0.0043    0.9506     29.9482           .     
+    18    Bungoma           Meru             2    0.0046    0.9460     29.9010           .     
+    17    CL23              Migori           4    0.0048    0.9413     30.0467      1.5547     
+    16    CL31              TransNzoia       3    0.0049    0.9364     30.4109      2.9159     
+    15    Busia             Kitui            2    0.0053    0.9310     30.8584           .     
+    14    Kakamega          Nyandarua        2    0.0056    0.9255     31.5265           .     
+    13    CL20              CL24             5    0.0058    0.9197     32.4426      2.0331     
+    12    Nyamira           Turkana          2    0.0063    0.9134     33.5685           .     
+    11    CL39              CL22            11    0.0066    0.9068     35.0353      4.1735     
+    10    CL18              CL14             4    0.0079    0.8989     36.5681      1.5532     
+     9    CL19              CL12             4    0.0087    0.8902     38.5223      1.6521     
+     8    CL15              CL9              6    0.0115    0.8787     40.3551      1.8783     
+     7    CL13              CL16             8    0.0124    0.8663     43.1986      3.5485     
+     6    CL8               CL17            10    0.0174    0.8489     46.0677      2.9622     
+     5    CL11              CL21            17    0.0200    0.8289     50.8799      9.3407     
+     4    CL10              CL6             14    0.0254    0.8035     58.6171      3.6985     
+     3    CL35              CL5             25    0.0681    0.7354     61.1353     28.3496     
+     2    CL7               CL4             22    0.0753    0.6601     87.3887     10.6634     
+     1    CL2               CL3             47    0.6601    0.0000           .     87.3887     
+
+
+                           Classification ascendante hierarchique des districts, methode=WARD                          2
+                                                                                09:30 Wednesday, December 16, 2026
+
+
+                                              Cluster Dendrogram
+
+         B K K M S M T T B M K N B K H K N T G M W M B N I T K M S T E M K E N K N K W L N K L M N U V
+         a i i u a a h r u e a y u i o e y u a a e i o y s a w o i a l a i m a i a a a a a i a a a a i
+         r s s r m n a a n r k a s t m r a r r k s g m e i i a m a n g c a b k l n j j i i r m r r s h
+         i u i a b d r n g u a n i u a i m k i u t o e r o t l b y a e h m u u i d i i k r i u s o i i
+         n m i n u e a s o   m d a i B c i a s e P r t i l a e a a R y a b   r f i a r i o n   a k n g
+         g u   g r r k N m   e a     a h r n s n o i     o T   s C i o k u   u i   d   p b y   b   G a
+         o     a u a a z a   g r     y o a a a i k         a   a   v   o           o   i i a   i   i
+                     N o     a u                 o         v       e   s               a   g   t   s
+                     i i       a                 t         e       r                       a       h
+                     t a                                   t                                       u
+                     h                                     a
+                     i
+
+0.6601 + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+     0 + XXXXXXXXX XXXXX XXXXXXX XXX XXXXXXX XXXXXXX XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXX
+
+Merge Distance
+
+                           Classification ascendante hierarchique des districts, methode=WARD                          3
+                                                                                09:30 Wednesday, December 16, 2026
+
+                                            l
+                                      r     a
+                    e                 e     n     m
+                    l           t     f     d     o     s
+                    e           e     r     l     b     o                                         m     d
+                    c           l     i     i     i     l                             c           i     v     c       C
+                    t           e     g     n     l     a                             u           c     d     d   C   L
+         c          r           v     e     e     e     r                             p           r     p     p   L   U
+         o          i     r     i     r     p     p     p     t     c                 b     c     o     l     l   U   S
+         u          c     a     s     a     h     h     a     a     h     s           o     l     w     a     a   S   N
+ O       n          i     d     i     t     o     o     n     b     a     o     b     a     o     a     y     y   T   A
+ b       t          t     i     o     o     n     n     e     l     i     f     e     r     c     v     e     e   E   M
+ s       y          y     o     n     r     e     e     l     e     r     a     d     d     k     e     r     r   R   E
+
+ 1  SiayaC         6.9   4.9  16.7   2.9  15.0   7.0   1.6   8.8   1.7  10.7   2.9   3.1  10.3  20.3   3.3   5.6  1  CL3
+ 2  TanaRiver      6.8   4.0  18.6   2.7  15.0   8.5   1.8   9.8   2.2  11.3   2.1   2.0   9.9  20.2   3.4   4.8  1  CL3
+ 3  Mombasa        8.9   4.6  14.2   2.4  13.0   6.2   2.4   9.6   1.2   8.4   2.7   2.3  10.9  22.8   3.4   5.1  1  CL3
+ 4  Isiolo        10.4   4.4  12.1   2.7   9.2   9.2   2.9  14.9   2.0   9.1   2.3   2.4  12.1  19.7   4.4   5.3  1  CL3
+ 5  TaitaTaveta   10.1   3.9  20.5   3.0  12.1   7.5   2.1  14.1   2.2   8.6   2.0   3.2  11.6  19.1   3.3   6.7  1  CL3
+ 6  Bomet          6.9   4.1  19.7   2.9  13.2  11.0   2.6  12.4   2.5  13.7   2.5   3.6  12.2  27.3   4.9   6.0  1  CL3
+ 7  Nyeri          9.3   4.1  16.4   2.8  16.9  14.2   3.3  14.7   2.2  13.6   3.0   3.4   9.7  21.1   6.0   5.8  1  CL3
+ 8  Kwale          7.2   4.6  15.2   1.9  16.2  10.4   2.9   9.1   1.5   7.5   2.9   2.5   7.9  18.0   4.6   6.9  1  CL3
+ 9  Elgeyo         9.8   5.7  26.7   2.8  17.7  13.3   4.0  20.6   3.1  13.0   3.4   3.9  18.1  34.8   4.2   6.8  1  CL3
+10  Machakos      11.9   5.0  21.1   3.0  23.6  15.1   3.0  19.4   3.7  13.0   4.9   4.6  16.7  37.3   5.6   9.6  1  CL3
+11  Kiambu        14.5   8.3  25.0   3.5  19.6  10.5   2.4  23.3   2.9  16.0   4.7   4.3  18.8  34.2   4.6   7.5  1  CL3
+12  Embu          12.5   7.8  29.5   4.1  16.4  15.7   3.8  23.1   4.2  21.5   4.7   5.8  20.9  25.7   8.4  12.6  1  CL3
+13  Nakuru        14.9   5.9  27.1   5.7  17.4  18.8   4.0  26.2   3.5  15.4   5.5   5.2  12.9  23.5   6.4  10.0  1  CL3
+14  Lamu          19.9  12.0  52.1   6.0  26.9  24.9   5.2  25.2   3.9  20.8   5.6   7.2  24.7  60.1   8.8  16.0  1  CL3
+15  Marsabit      22.7   9.9  42.9   5.1  30.6  19.0   5.9  24.6   3.6  25.9   5.9   8.8  29.3  61.6  11.3  18.6  1  CL3
+16  Kilifi        14.2   9.4  27.2   5.1  20.6  23.3   4.3  24.6   3.9  27.1   5.0   7.7  21.4  40.5   7.8   8.7  1  CL3
+17  Nandi         13.4   8.2  28.7   6.5  18.9  21.9   5.7  19.8   4.8  25.0   6.6   5.5  20.1  37.8  10.2  13.1  1  CL3
+18  Kajiado       17.3  10.0  33.3   5.5  27.3  18.6   3.4  22.1   3.0  13.6   3.2   4.6  15.9  38.4   8.5  10.3  1  CL3
+19  Wajir         11.4  10.0  38.4   5.6  32.4  12.9   3.8  24.0   4.6  26.8   4.7   5.1  19.8  38.3   9.3   9.6  1  CL3
+20  Laikipia      12.4  10.4  30.9   5.6  18.7  12.9   4.9  22.5   2.6  25.8   5.3   6.8  15.0  45.1   5.3  13.9  1  CL3
+21  Nairobi       16.9   8.7  31.0   4.1  32.6  15.3   6.0  31.7   2.7  21.2   6.2   7.9  20.7  34.1   6.3  15.4  1  CL3
+22  Muranga       25.3  14.0  46.0   7.9  26.8  20.0   5.4  39.1   4.5  30.8   5.0   6.2  25.0  59.4  11.6  18.3  2  CL7
+23  Samburu       25.4  15.2  36.9   6.5  31.5  24.7   6.4  44.9   6.4  37.4   5.2   6.2  33.8  69.0  10.6  18.0  2  CL7
+24  Mandera       25.2  13.0  47.8   9.0  36.2  31.2   6.9  55.4   8.3  38.6   7.6  13.6  32.6  62.5   9.3  19.5  2  CL7
+25  TharakaNithi  36.2  12.8  39.2   8.3  43.3  35.6   6.6  50.9   7.4  37.5   7.4  13.6  32.6  81.3  11.1  17.5  2  CL7
+26  Narok         18.2   8.7  26.1   4.6  35.9  18.4   6.7  24.2   3.6  24.8   4.8   6.4  30.8  55.3  10.3  14.9  1  CL3
+27  Kirinyaga     17.4   8.0  48.0   5.5  33.4  27.2   6.2  28.9   4.9  28.9   7.8   6.0  28.4  43.2   8.5  18.2  1  CL3
+28  UasinGishu    23.8   7.7  45.1   4.9  26.9  24.8   6.2  26.9   3.0  23.9   5.4   8.6  19.4  40.6  10.6   9.8  1  CL3
+29  Vihiga        24.5  12.7  28.2   4.7  23.9  28.7   4.9  35.4   5.7  24.2   5.5   9.7  28.1  41.8  10.6  13.3  1  CL3
+30  Makueni       38.0  14.2  66.8  10.5  50.2  31.0   7.5  32.4   5.1  28.4  10.5   9.2  30.0  52.3  16.2  26.2  3  CL4
+31  WestPokot     37.9  21.0  72.9  11.2  46.9  32.9   8.5  58.1   5.5  35.2  11.9  10.3  31.2  56.5  15.7  21.6  3  CL4
+32  Kisii         24.6  14.5  55.8   7.3  39.9  26.5   6.7  39.6   5.1  31.4   7.3  11.0  33.8  68.7  13.7  14.8  2  CL7
+33  Garissa       41.8  17.6  62.9   8.6  60.4  29.1   7.3  43.9   6.3  41.6   8.1   9.1  35.7  63.8  14.9  18.5  3  CL4
+34  Baringo       35.0  15.3  48.8  11.3  31.6  37.3   6.7  32.5   4.7  31.7  10.2   8.2  36.8  70.6  11.6  20.6  2  CL7
+35  Kisumu        32.1  16.2  37.5   6.2  38.6  21.0   6.0  28.3   6.2  38.5   9.8   7.4  36.5  65.8   9.1  22.7  2  CL7
+36  HomaBay       37.9  14.9  57.0  10.2  51.3  30.6  12.0  68.9   7.8  45.6   8.3   9.9  40.9  72.1  19.4  20.6  3  CL4
+37  Kericho       37.4  17.0  49.5  12.1  46.1  42.8  11.6  45.7   6.8  53.5  11.5   9.6  32.1  60.8  18.5  28.0  3  CL4
+38  Bungoma       30.0  19.6  84.7   9.8  60.8  31.3  11.9  67.5   9.1  61.8  10.7  16.0  52.3  96.3  17.3  34.0  3  CL4
+39  Meru          33.3  16.9  86.8   8.9  63.7  43.1   7.2  64.1   9.8  49.8  12.6  15.6  35.5  85.5  16.3  31.1  3  CL4
+40  Migori        39.8  18.5  77.5  11.7  58.4  31.0   6.7  38.8   6.8  32.9  12.4  12.6  45.6  84.6  16.9  24.0  3  CL4
+41  TransNzoia    27.9  21.5  59.9   8.2  41.8  33.7   9.8  60.5   5.6  38.7   8.2  15.0  31.8  55.0  10.7  21.7  2  CL7
+42  Busia         37.2  22.0  52.5  13.5  64.7  54.5  12.6  49.2   7.8  53.9   8.4  13.6  38.5  68.7  12.7  31.9  3  CL4
+43  Kitui         32.0  26.0  68.2  12.1  78.4  51.4   8.5  55.3   8.7  45.1   9.8  12.6  55.5  64.7  18.2  27.0  3  CL4
+44  Kakamega      48.5  25.3  65.0   9.9  49.4  34.2   8.6  60.3  10.4  58.6  11.5  15.0  56.3  66.6  18.8  34.0  3  CL4
+45  Nyandarua     33.2  22.5  64.4  12.7  57.2  34.5   8.6  47.9  10.8  50.2  10.0  17.7  64.0  88.9  13.9  23.0  3  CL4
+46  Nyamira       46.4  20.1  78.5   8.5  65.9  39.7  11.8  59.8   7.1  34.8  14.3  10.5  46.0  78.7  14.8  30.5  3  CL4
+47  Turkana       44.6  21.9  88.8  14.5  51.2  32.7  12.7  62.3   5.8  51.7  10.5  12.3  41.5  68.7  11.6  22.9  3  CL4
+
+
+                           Classification ascendante hierarchique des districts, methode=WARD                          4
+                                                                                09:30 Wednesday, December 16, 2026
+
+------------------------------------------------------ CLUSTER=1 -------------------------------------------------------
+
+                                              l
+                                        r     a
+                       e                e     n     m
+                       l           t    f     d     o    s
+                       e           e    r     l     b    o                                      m     d
+                       c           l    i     i     i    l                          c           i     v     c    C
+                       t           e    g     n     l    a                          u           c     d     d    L
+             c         r           v    e     e     e    r                          p           r     p     p    U
+             o         i     r     i    r     p     p    p     t    c               b     c     o     l     l    S
+             u         c     a     s    a     h     h    a     a    h     s         o     l     w     a     a    N
+     O       n         i     d     i    t     o     o    n     b    a     o    b    a     o     a     y     y    A
+     b       t         t     i     o    o     n     n    e     l    i     f    e    r     c     v     e     e    M
+     s       y         y     o     n    r     e     e    l     e    r     a    d    d     k     e     r     r    E
+
+     1  SiayaC        6.9   4.9  16.7  2.9  15.0   7.0  1.6   8.8  1.7  10.7  2.9  3.1  10.3  20.3   3.3   5.6  CL3
+     2  TanaRiver     6.8   4.0  18.6  2.7  15.0   8.5  1.8   9.8  2.2  11.3  2.1  2.0   9.9  20.2   3.4   4.8  CL3
+     3  Mombasa       8.9   4.6  14.2  2.4  13.0   6.2  2.4   9.6  1.2   8.4  2.7  2.3  10.9  22.8   3.4   5.1  CL3
+     4  Isiolo       10.4   4.4  12.1  2.7   9.2   9.2  2.9  14.9  2.0   9.1  2.3  2.4  12.1  19.7   4.4   5.3  CL3
+     5  TaitaTaveta  10.1   3.9  20.5  3.0  12.1   7.5  2.1  14.1  2.2   8.6  2.0  3.2  11.6  19.1   3.3   6.7  CL3
+     6  Bomet         6.9   4.1  19.7  2.9  13.2  11.0  2.6  12.4  2.5  13.7  2.5  3.6  12.2  27.3   4.9   6.0  CL3
+     7  Nyeri         9.3   4.1  16.4  2.8  16.9  14.2  3.3  14.7  2.2  13.6  3.0  3.4   9.7  21.1   6.0   5.8  CL3
+     8  Kwale         7.2   4.6  15.2  1.9  16.2  10.4  2.9   9.1  1.5   7.5  2.9  2.5   7.9  18.0   4.6   6.9  CL3
+     9  Elgeyo        9.8   5.7  26.7  2.8  17.7  13.3  4.0  20.6  3.1  13.0  3.4  3.9  18.1  34.8   4.2   6.8  CL3
+    10  Machakos     11.9   5.0  21.1  3.0  23.6  15.1  3.0  19.4  3.7  13.0  4.9  4.6  16.7  37.3   5.6   9.6  CL3
+    11  Kiambu       14.5   8.3  25.0  3.5  19.6  10.5  2.4  23.3  2.9  16.0  4.7  4.3  18.8  34.2   4.6   7.5  CL3
+    12  Embu         12.5   7.8  29.5  4.1  16.4  15.7  3.8  23.1  4.2  21.5  4.7  5.8  20.9  25.7   8.4  12.6  CL3
+    13  Nakuru       14.9   5.9  27.1  5.7  17.4  18.8  4.0  26.2  3.5  15.4  5.5  5.2  12.9  23.5   6.4  10.0  CL3
+    14  Lamu         19.9  12.0  52.1  6.0  26.9  24.9  5.2  25.2  3.9  20.8  5.6  7.2  24.7  60.1   8.8  16.0  CL3
+    15  Marsabit     22.7   9.9  42.9  5.1  30.6  19.0  5.9  24.6  3.6  25.9  5.9  8.8  29.3  61.6  11.3  18.6  CL3
+    16  Kilifi       14.2   9.4  27.2  5.1  20.6  23.3  4.3  24.6  3.9  27.1  5.0  7.7  21.4  40.5   7.8   8.7  CL3
+    17  Nandi        13.4   8.2  28.7  6.5  18.9  21.9  5.7  19.8  4.8  25.0  6.6  5.5  20.1  37.8  10.2  13.1  CL3
+    18  Kajiado      17.3  10.0  33.3  5.5  27.3  18.6  3.4  22.1  3.0  13.6  3.2  4.6  15.9  38.4   8.5  10.3  CL3
+    19  Wajir        11.4  10.0  38.4  5.6  32.4  12.9  3.8  24.0  4.6  26.8  4.7  5.1  19.8  38.3   9.3   9.6  CL3
+    20  Laikipia     12.4  10.4  30.9  5.6  18.7  12.9  4.9  22.5  2.6  25.8  5.3  6.8  15.0  45.1   5.3  13.9  CL3
+    21  Nairobi      16.9   8.7  31.0  4.1  32.6  15.3  6.0  31.7  2.7  21.2  6.2  7.9  20.7  34.1   6.3  15.4  CL3
+    22  Narok        18.2   8.7  26.1  4.6  35.9  18.4  6.7  24.2  3.6  24.8  4.8  6.4  30.8  55.3  10.3  14.9  CL3
+    23  Kirinyaga    17.4   8.0  48.0  5.5  33.4  27.2  6.2  28.9  4.9  28.9  7.8  6.0  28.4  43.2   8.5  18.2  CL3
+    24  UasinGishu   23.8   7.7  45.1  4.9  26.9  24.8  6.2  26.9  3.0  23.9  5.4  8.6  19.4  40.6  10.6   9.8  CL3
+    25  Vihiga       24.5  12.7  28.2  4.7  23.9  28.7  4.9  35.4  5.7  24.2  5.5  9.7  28.1  41.8  10.6  13.3  CL3
+
+------------------------------------------------------ CLUSTER=2 -------------------------------------------------------
+
+                                              l
+                                        r     a
+                      e                 e     n     m
+                      l           t     f     d     o    s
+                      e           e     r     l     b    o                                        m     d
+                      c           l     i     i     i    l                            c           i     v     c    C
+                      t           e     g     n     l    a                            u           c     d     d    L
+           c          r           v     e     e     e    r                            p           r     p     p    U
+           o          i     r     i     r     p     p    p     t    c                 b     c     o     l     l    S
+           u          c     a     s     a     h     h    a     a    h     s           o     l     w     a     a    N
+   O       n          i     d     i     t     o     o    n     b    a     o     b     a     o     a     y     y    A
+   b       t          t     i     o     o     n     n    e     l    i     f     e     r     c     v     e     e    M
+   s       y          y     o     n     r     e     e    l     e    r     a     d     d     k     e     r     r    E
+
+  26  Muranga       25.3  14.0  46.0   7.9  26.8  20.0  5.4  39.1  4.5  30.8   5.0   6.2  25.0  59.4  11.6  18.3  CL7
+  27  Samburu       25.4  15.2  36.9   6.5  31.5  24.7  6.4  44.9  6.4  37.4   5.2   6.2  33.8  69.0  10.6  18.0  CL7
+  28  Mandera       25.2  13.0  47.8   9.0  36.2  31.2  6.9  55.4  8.3  38.6   7.6  13.6  32.6  62.5   9.3  19.5  CL7
+  29  TharakaNithi  36.2  12.8  39.2   8.3  43.3  35.6  6.6  50.9  7.4  37.5   7.4  13.6  32.6  81.3  11.1  17.5  CL7
+  30  Kisii         24.6  14.5  55.8   7.3  39.9  26.5  6.7  39.6  5.1  31.4   7.3  11.0  33.8  68.7  13.7  14.8  CL7
+  31  Baringo       35.0  15.3  48.8  11.3  31.6  37.3  6.7  32.5  4.7  31.7  10.2   8.2  36.8  70.6  11.6  20.6  CL7
+  32  Kisumu        32.1  16.2  37.5   6.2  38.6  21.0  6.0  28.3  6.2  38.5   9.8   7.4  36.5  65.8   9.1  22.7  CL7
+  33  TransNzoia    27.9  21.5  59.9   8.2  41.8  33.7  9.8  60.5  5.6  38.7   8.2  15.0  31.8  55.0  10.7  21.7  CL7
+
+------------------------------------------------------ CLUSTER=3 -------------------------------------------------------
+
+                                            l
+                                      r     a
+                    e                 e     n     m
+                    l           t     f     d     o     s
+                    e           e     r     l     b     o                                         m     d
+                    c           l     i     i     i     l                             c           i     v     c    C
+                    t           e     g     n     l     a                             u           c     d     d    L
+           c        r           v     e     e     e     r                             p           r     p     p    U
+           o        i     r     i     r     p     p     p     t     c                 b     c     o     l     l    S
+           u        c     a     s     a     h     h     a     a     h     s           o     l     w     a     a    N
+    O      n        i     d     i     t     o     o     n     b     a     o     b     a     o     a     y     y    A
+    b      t        t     i     o     o     n     n     e     l     i     f     e     r     c     v     e     e    M
+    s      y        y     o     n     r     e     e     l     e     r     a     d     d     k     e     r     r    E
+
+   34  Makueni    38.0  14.2  66.8  10.5  50.2  31.0   7.5  32.4   5.1  28.4  10.5   9.2  30.0  52.3  16.2  26.2  CL4
+   35  WestPokot  37.9  21.0  72.9  11.2  46.9  32.9   8.5  58.1   5.5  35.2  11.9  10.3  31.2  56.5  15.7  21.6  CL4
+   36  Garissa    41.8  17.6  62.9   8.6  60.4  29.1   7.3  43.9   6.3  41.6   8.1   9.1  35.7  63.8  14.9  18.5  CL4
+   37  HomaBay    37.9  14.9  57.0  10.2  51.3  30.6  12.0  68.9   7.8  45.6   8.3   9.9  40.9  72.1  19.4  20.6  CL4
+   38  Kericho    37.4  17.0  49.5  12.1  46.1  42.8  11.6  45.7   6.8  53.5  11.5   9.6  32.1  60.8  18.5  28.0  CL4
+   39  Bungoma    30.0  19.6  84.7   9.8  60.8  31.3  11.9  67.5   9.1  61.8  10.7  16.0  52.3  96.3  17.3  34.0  CL4
+   40  Meru       33.3  16.9  86.8   8.9  63.7  43.1   7.2  64.1   9.8  49.8  12.6  15.6  35.5  85.5  16.3  31.1  CL4
+   41  Migori     39.8  18.5  77.5  11.7  58.4  31.0   6.7  38.8   6.8  32.9  12.4  12.6  45.6  84.6  16.9  24.0  CL4
+   42  Busia      37.2  22.0  52.5  13.5  64.7  54.5  12.6  49.2   7.8  53.9   8.4  13.6  38.5  68.7  12.7  31.9  CL4
+   43  Kitui      32.0  26.0  68.2  12.1  78.4  51.4   8.5  55.3   8.7  45.1   9.8  12.6  55.5  64.7  18.2  27.0  CL4
+   44  Kakamega   48.5  25.3  65.0   9.9  49.4  34.2   8.6  60.3  10.4  58.6  11.5  15.0  56.3  66.6  18.8  34.0  CL4
+   45  Nyandarua  33.2  22.5  64.4  12.7  57.2  34.5   8.6  47.9  10.8  50.2  10.0  17.7  64.0  88.9  13.9  23.0  CL4
+   46  Nyamira    46.4  20.1  78.5   8.5  65.9  39.7  11.8  59.8   7.1  34.8  14.3  10.5  46.0  78.7  14.8  30.5  CL4
+   47  Turkana    44.6  21.9  88.8  14.5  51.2  32.7  12.7  62.3   5.8  51.7  10.5  12.3  41.5  68.7  11.6  22.9  CL4
+
+
+                           Classification ascendante hierarchique des districts, methode=WARD                          5
+                                                                                09:30 Wednesday, December 16, 2026
+
+                         ----------------------------------------------------------------------
+                         |                            |           classe            |         |
+                         |                            |-----------------------------|         |
+                         |                            |    1    |    2    |    3    |   All   |
+                         |                            |---------+---------+---------+---------|
+                         |                            | moyenne | moyenne | moyenne | moyenne |
+                         |----------------------------+---------+---------+---------+---------|
+                         |electricity                 |    13.69|    28.96|    38.43|    23.66|
+                         |radio                       |     7.32|    15.31|    19.82|    12.40|
+                         |television                  |    27.79|    46.49|    69.68|    43.45|
+                         |refrigerator                |     4.14|     8.09|    11.01|     6.86|
+                         |landlinephone               |    21.34|    36.21|    57.47|    34.63|
+                         |mobilephone                 |    15.81|    28.75|    37.06|    24.34|
+                         |solarpanel                  |     4.00|     6.81|     9.68|     6.17|
+                         |table                       |    20.64|    43.90|    53.87|    34.50|
+                         |chair                       |     3.17|     6.03|     7.70|     5.00|
+                         |sofa                        |    17.99|    35.58|    45.94|    29.31|
+                         |bed                         |     4.38|     7.59|    10.75|     6.83|
+                         |cupboard                    |     5.22|    10.15|    12.43|     8.21|
+                         |clock                       |    17.82|    32.86|    43.22|    27.95|
+                         |microwave                   |    34.43|    66.54|    72.01|    51.09|
+                         |dvdplayer                   |     6.80|    10.96|    16.09|    10.27|
+                         |cdplayer                    |    10.18|    19.14|    26.66|    16.61|
+                         ----------------------------------------------------------------------
+

@@ -1,0 +1,287 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          libname TPsexp ".";
+NOTE: Libref TPSEXP was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_16cb1f0f43854a0bb582f1768caeab59
+4          data TPsexp.kenya;
+5            infile datalines;
+6            length county $ 16;
+7            input county $ electricity radio television refrigerator landlinephone mobilephone solarpanel table chair sofa bed cupboard clock microwave dvdplayer cdplayer;
+8          datalines;
+56         ;
+57         run;
+
+NOTE: The data set TPSEXP.KENYA has 47 observations and 17 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59         TITLE "Classification ascendante hierarchique des districts, methode=WARD";
+60         PROC CLUSTER DATA=TPsexp.kenya
+61         	METHOD=ward
+62         	OUTTREE=tree
+63         	PSEUDO
+64         	RSQUARE
+65         	SIMPLE
+66         	STANDARD;
+67         ID county ;
+68         VAR electricity -- cdplayer ;
+69         RUN;
+NOTE: PROC CLUSTER: 16 variables clustered using Ward method
+NOTE: The data set WORK.TREE has 93 observations and 27 variables.
+NOTE: PROCEDURE CLUSTER used (Total process time):
+      real time           0.28 seconds
+      cpu time            0.26 seconds
+      
+
+70
+71         PROC TREE DATA=tree NCLUSTERS=3 OUT=out; /*3 classes*/
+72         copy electricity --cdplayer ;
+73         ID county;
+74         run;
+NOTE: PROCEDURE TREE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+75
+76         %macro valeurtest(vble) ;
+77
+78         title "";
+79         PROC SQL;
+80         CREATE TABLE meanbyclus AS
+81         SELECT DISTINCT mean(&vble) as byclus_m&vble, cluster, 1 as indic, count(*) as nl
+82         FROM out
+83         GROUP BY cluster
+84         ;
+85
+86
+87         CREATE TABLE meantot AS
+88         SELECT DISTINCT mean(&vble) as m&vble, var(&vble) as var&vble, 1 as indic, count(*) as n
+89         FROM out
+90         ;
+91
+92         create table pourvaleurtest as
+93         select data1.cluster, data1.byclus_m&vble,  data2.m&vble, data2.var&vble, data1.nl, data2.n
+94         from meanbyclus as data1 FULL JOIN meantot as data2
+95         on data1.indic=data2.indic;
+96
+97         create table &vble as
+98         select cluster as cluster,((byclus_m&vble-m&vble)/sqrt(((n-nl)/nl)*(var&vble/(n-1)))) as &vble
+99         from pourvaleurtest
+100        order by cluster
+101        ;
+102        QUIT;
+103        %mend valeurtest;
+104
+105
+106        %LET selvar=electricity radio television refrigerator landlinephone mobilephone solarpanel
+107        table chair sofa bed cupboard clock microwave dvdplayer cdplayer;
+108
+109        %valeurtest(%scan(&selvar,1,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.ELECTRICITY created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+110        %valeurtest(%scan(&selvar,2,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.RADIO created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+111        %valeurtest(%scan(&selvar,3,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.TELEVISION created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+112        %valeurtest(%scan(&selvar,4,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.REFRIGERATOR created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+113        %valeurtest(%scan(&selvar,5,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.LANDLINEPHONE created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+114        %valeurtest(%scan(&selvar,6,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.MOBILEPHONE created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+115        %valeurtest(%scan(&selvar,7,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.SOLARPANEL created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+116        %valeurtest(%scan(&selvar,8,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.TABLE created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+117        %valeurtest(%scan(&selvar,9,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.CHAIR created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.10 seconds
+      cpu time            0.10 seconds
+      
+
+118        %valeurtest(%scan(&selvar,10,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.SOFA created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+119        %valeurtest(%scan(&selvar,11,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.BED created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.10 seconds
+      cpu time            0.10 seconds
+      
+
+120        %valeurtest(%scan(&selvar,12,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.CUPBOARD created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+121        %valeurtest(%scan(&selvar,13,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.CLOCK created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+122        %valeurtest(%scan(&selvar,14,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.MICROWAVE created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+123        %valeurtest(%scan(&selvar,15,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.DVDPLAYER created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+
+124        %valeurtest(%scan(&selvar,16,' '));
+NOTE: Table WORK.MEANBYCLUS created, with 3 rows and 4 columns.
+NOTE: Table WORK.MEANTOT created, with 1 rows and 4 columns.
+NOTE: Table WORK.POURVALEURTEST created, with 3 rows and 6 columns.
+NOTE: Table WORK.CDPLAYER created, with 3 rows and 2 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+
+125
+126        data vt;
+127        merge &selvar;
+128        by cluster;
+129        run;
+
+NOTE: There were 3 observations read from the data set WORK.ELECTRICITY.
+NOTE: There were 3 observations read from the data set WORK.RADIO.
+NOTE: There were 3 observations read from the data set WORK.TELEVISION.
+NOTE: There were 3 observations read from the data set WORK.REFRIGERATOR.
+NOTE: There were 3 observations read from the data set WORK.LANDLINEPHONE.
+NOTE: There were 3 observations read from the data set WORK.MOBILEPHONE.
+NOTE: There were 3 observations read from the data set WORK.SOLARPANEL.
+NOTE: There were 3 observations read from the data set WORK.TABLE.
+NOTE: There were 3 observations read from the data set WORK.CHAIR.
+NOTE: There were 3 observations read from the data set WORK.SOFA.
+NOTE: There were 3 observations read from the data set WORK.BED.
+NOTE: There were 3 observations read from the data set WORK.CUPBOARD.
+NOTE: There were 3 observations read from the data set WORK.CLOCK.
+NOTE: There were 3 observations read from the data set WORK.MICROWAVE.
+NOTE: There were 3 observations read from the data set WORK.DVDPLAYER.
+NOTE: There were 3 observations read from the data set WORK.CDPLAYER.
+NOTE: The data set WORK.VT has 3 observations and 17 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.09 seconds
+      cpu time            0.09 seconds
+      
+
+130
+131        Title "Valeurs tests";
+132        proc tabulate data=vt noseps format =8.2;
+133        class cluster ;
+134        var &selvar;
+135        table(&selvar),
+136        mean="valeur test"*(cluster)
+137        /rts=7 condense ;
+138        label cluster='Classes';
+139        run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

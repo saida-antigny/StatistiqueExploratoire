@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-16T09:30:05.641910Z",
+  "_captured_run_id": "r_2d66d3db3a9e4df094f20c6c4bf24da9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set TPSEXP.KENYA has 47 observations and 17 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

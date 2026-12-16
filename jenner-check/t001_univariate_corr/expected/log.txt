@@ -1,0 +1,55 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          libname TPsexp ".";
+NOTE: Libref TPSEXP was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_af48425cc0f34ecb86b78e2519260462
+4          data TPsexp.kenya;
+5            infile datalines;
+6            length county $ 16;
+7            input county $ electricity radio television refrigerator landlinephone mobilephone solarpanel table chair sofa bed cupboard clock microwave dvdplayer cdplayer;
+8          datalines;
+56         ;
+57         run;
+
+NOTE: The data set TPSEXP.KENYA has 47 observations and 17 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59         PROC CONTENTS DATA=TPsexp.kenya;
+60         RUN;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62         proc means data=TPsexp.kenya  MIN MEAN MAX MEDIAN CLM VAR Q1 Q3 Maxdec=2 ;
+63         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+64
+65         PROC UNIVARIATE DATA=TPsexp.kenya;
+66         RUN;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68         PROC CORR DATA=TPsexp.kenya plots out= matrice_covariance ;
+69         var electricity -- cdplayer ;
+70         RUN;
+NOTE: The data set WORK.MATRICE_COVARIANCE has 19 observations and 18 variables.
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.45 seconds
+      cpu time            0.43 seconds
+      
+

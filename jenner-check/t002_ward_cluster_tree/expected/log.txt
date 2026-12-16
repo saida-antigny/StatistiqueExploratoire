@@ -1,0 +1,120 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          libname TPsexp ".";
+NOTE: Libref TPSEXP was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_b68f7b7e269a4def8cc90fd82b0d2292
+4          data TPsexp.kenya;
+5            infile datalines;
+6            length county $ 16;
+7            input county $ electricity radio television refrigerator landlinephone mobilephone solarpanel table chair sofa bed cupboard clock microwave dvdplayer cdplayer;
+8          datalines;
+56         ;
+57         run;
+
+NOTE: The data set TPSEXP.KENYA has 47 observations and 17 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59         TITLE "Classification ascendante hierarchique des districts, methode=WARD";
+60         PROC CLUSTER DATA=TPsexp.kenya
+61         	METHOD=ward
+62         	OUTTREE=tree
+63         	PSEUDO
+64         	RSQUARE
+65         	SIMPLE
+66         	STANDARD;
+67         ID county ;
+68         VAR electricity -- cdplayer ;
+69         RUN;
+NOTE: PROC CLUSTER: 16 variables clustered using Ward method
+NOTE: The data set WORK.TREE has 93 observations and 27 variables.
+NOTE: PROCEDURE CLUSTER used (Total process time):
+      real time           0.28 seconds
+      cpu time            0.27 seconds
+      
+
+70
+71         proc sort data=tree;
+72           by _ncl_; /* tri par rapport au nombre de classe */
+73         run;
+NOTE: There were 93 observations read from the data set WORK.TREE.
+NOTE: The data set WORK.TREE has 93 observations and 27 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+74              /****sprsq *****/
+75         data sprsq;
+76          set tree;
+77          by _ncl_;
+78         if first._ncl_;
+79         keep _ncl_ _sprsq_;
+80         run;
+
+NOTE: There were 93 observations read from the data set WORK.TREE.
+NOTE: The data set WORK.SPRSQ has 47 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+81
+82         PROC TREE DATA=tree NCLUSTERS=3 OUT=out; /*3 classes*/
+83         copy electricity --cdplayer ;
+84         ID county;
+85         run;
+NOTE: PROCEDURE TREE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+86
+87         PROC PRINT DATA=out;
+88         RUN;
+
+NOTE: There were 47 observations read from the data set WORK.OUT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         PROC SORT DATA=out;
+91         BY cluster;
+92         RUN;
+NOTE: There were 47 observations read from the data set WORK.OUT.
+NOTE: The data set WORK.OUT has 47 observations and 19 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+93         PROC PRINT DATA=out;
+94         BY cluster;
+95         RUN;
+
+NOTE: There were 47 observations read from the data set WORK.OUT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+96
+97         PROC TABULATE DATA=out NOSEPS FORMAT=8.2;
+98         CLASS cluster;
+99         var electricity --cdplayer ;
+100        TABLE (electricity --cdplayer), (cluster all)*(mean) / rts= 7 condense ;
+101        LABEL cluster="classe";
+102        KEYLABEL mean="moyenne";
+103        RUN;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
